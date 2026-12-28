@@ -1,0 +1,16 @@
+# Virtual environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Datasets (keep only a few sample test images for the live demo)
+data/raw/
+data/merged/
+data/enhanced/
+!data/sample_test_images/
+
+# Training runs & temporary logs
+runs/
+*.log
+.ipynb_checkpoints/

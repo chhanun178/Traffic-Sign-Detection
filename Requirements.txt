@@ -1,0 +1,26 @@
+# Image Processing & Enhancement
+opencv-python>=4.10.0
+scikit-image>=0.24.0
+Pillow>=10.4.0
+albumentations>=1.4.0
+
+# AI & Object Detection (PyTorch + YOLO)
+torch>=2.4.0
+torchvision>=0.19.0
+ultralytics>=8.3.0
+
+# Data Manipulation & Evaluation
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.5.0
+PyYAML>=6.0.2
+tqdm>=4.66.0
+
+# Visualization & Notebooks (for Presentation Slides)
+matplotlib>=3.9.0
+seaborn>=0.13.0
+jupyter>=1.1.0
+ipykernel>=6.29.0
+
+# Web Deployment
+streamlit>=1.39.0
